@@ -49,7 +49,7 @@ Descriptivos, pruebas t, ANOVA, correlaciones, alfa de Cronbach y regresión.
 
 `JavaScript` `Chart.js` `Sin backend`
 
-<a href="https://github.com/REKOL08/AnalisisCuant"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/BIBLIOTECAS-AREANDINA/AnalisisCuant"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -60,7 +60,7 @@ Scopus / Web of Science, índices h y g, leyes de Lotka y Bradford, coautoría.
 
 `Bibliometría` `Visualización` `Scopus`
 
-<a href="https://github.com/REKOL08/BibliometriX"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/BIBLIOTECAS-AREANDINA/BibliometriX"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
@@ -73,7 +73,7 @@ Disponibilidad, renovaciones, reservas y rutas por sede.
 
 `Node.js` `n8n` `Google Sheets` `IA`
 
-<a href="https://github.com/REKOL08/chatbot"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/REPOSITORIO_INSTITUCIONAL_PRIVADO-64748B?style=for-the-badge&logo=lock&logoColor=white" alt="Repositorio institucional privado"/>
 
 </td>
 <td width="50%" valign="top">
@@ -97,7 +97,7 @@ Formularios, PDF, organización en Drive y notificaciones.
 
 `Apps Script` `Automatización`
 
-<a href="https://github.com/REKOL08/digitk-cargue-repositorio"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/REPOSITORIO_INSTITUCIONAL_PRIVADO-64748B?style=for-the-badge&logo=lock&logoColor=white" alt="Repositorio institucional privado"/>
 
 </td>
 <td width="50%" valign="top">
