@@ -9,7 +9,7 @@
 
 <a href="https://orcid.org/0009-0007-1830-1054"><img src="https://img.shields.io/badge/ORCID-0009--0007--1830--1054-0369A1?style=for-the-badge&logo=orcid&logoColor=white"/></a>
 <a href="https://linkedin.com/in/alejandro-labrada-jimenez-a79768253"><img src="https://img.shields.io/badge/LinkedIn-Alejandro%20Labrada-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://g.dev/rekol08"><img src="https://img.shields.io/badge/Google_Developers-g.dev%2Frekol08-4285F4?style=for-the-badge&logo=google&logoColor=white"/></a>
+<a href="https://g.dev/rekol08dev"><img src="https://img.shields.io/badge/Google_Developers-g.dev%2Frekol08dev-4285F4?style=for-the-badge&logo=google&logoColor=white"/></a>
 <a href="https://allsoft.pages.dev"><img src="https://img.shields.io/badge/ALLSoft-allsoft.pages.dev-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white"/></a>
 
 <br><br>
@@ -246,7 +246,7 @@ philosophy: [build, test, automate, document, improve]
 
 <a href="https://orcid.org/0009-0007-1830-1054"><img src="https://img.shields.io/badge/ORCID-0369A1?style=for-the-badge&logo=orcid&logoColor=white"/></a>
 <a href="https://linkedin.com/in/alejandro-labrada-jimenez-a79768253"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://g.dev/rekol08"><img src="https://img.shields.io/badge/Google_Developers-4285F4?style=for-the-badge&logo=google&logoColor=white"/></a>
+<a href="https://g.dev/rekol08dev"><img src="https://img.shields.io/badge/Google_Developers-4285F4?style=for-the-badge&logo=google&logoColor=white"/></a>
 <a href="https://github.com/REKOL08"><img src="https://img.shields.io/badge/GitHub-1E40AF?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <img src="./assets/footer.svg" width="100%" alt="The dream started here. Now I'm building it."/>
