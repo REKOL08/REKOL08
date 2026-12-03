@@ -30,113 +30,97 @@
 <img src="./assets/h-projects.svg" width="100%" alt="Proyectos"/>
 
 <!-- proyectos-datos-destacados -->
-### Herramientas de datos destacadas
+### 🛠️ Herramientas para desarrolladores · SQL y bases de datos
 
-- [MiniDB](https://github.com/REKOL08/minidb) · Motor relacional desde cero que explica sus consultas.
-- [QueryScope](https://github.com/REKOL08/queryscope) · Perfilador de consultas para SQLite y PostgreSQL que detecta regresiones.
-- [SQLGuard](https://github.com/REKOL08/sqlguard) · Auditor de migraciones SQL con salida SARIF e integración continua.
-- [CSV2SQL](https://github.com/REKOL08/csv2sql) · Conversión de archivos tabulares a SQL con inferencia de tipos y claves.
-<!-- /proyectos-datos-destacados -->
-
+Proyectos abiertos con licencia MIT, pruebas, integración continua y release `v0.1.0`.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📊 AnalisisCuant
-**Motor de estadística cuantitativa, 100% en el navegador.**
-Descriptivos, pruebas t, ANOVA, correlaciones, alfa de Cronbach y regresión.
+### 🛡️ SQLGuard
+**Auditor de migraciones SQL antes de aplicarlas.**
+Detecta `DROP`, `UPDATE` sin `WHERE`, FK sin índice y más. Salida SARIF y GitHub Action.
 
-`JavaScript` `Chart.js` `Sin backend`
+`Python` `PostgreSQL` `SARIF` `CI`
 
-<a href="https://github.com/BIBLIOTECAS-AREANDINA/AnalisisCuant"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 BibliometriX
-**Análisis bibliométrico en el navegador.**
-Scopus / Web of Science, índices h y g, leyes de Lotka y Bradford, coautoría.
-
-`Bibliometría` `Visualización` `Scopus`
-
-<a href="https://github.com/BIBLIOTECAS-AREANDINA/BibliometriX"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Librín
-**Chatbot de biblioteca con IA y reservas.**
-Disponibilidad, renovaciones, reservas y rutas por sede.
-
-`Node.js` `n8n` `Google Sheets` `IA`
-
-<img src="https://img.shields.io/badge/REPOSITORIO_INSTITUCIONAL_PRIVADO-64748B?style=for-the-badge&logo=lock&logoColor=white" alt="Repositorio institucional privado"/>
+<a href="https://github.com/REKOL08/sqlguard"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 📈 Estadincho
-**Visualización interactiva sin código.**
-Sube un Excel o CSV y obtén un dashboard.
+### 🔬 QueryScope
+**Perfilador de consultas para SQLite y PostgreSQL.**
+Explica el plan, sugiere índices verificados y detecta regresiones en CI.
 
-`Python` `Dashboard`
+`Python` `EXPLAIN` `Rendimiento`
 
-<a href="https://github.com/REKOL08/estadincho-gen-v5"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/REKOL08/queryscope"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🗂️ Digitk
-**Cargue automatizado al repositorio institucional.**
-Formularios, PDF, organización en Drive y notificaciones.
+### 🧱 MiniDB
+**Motor de base de datos relacional desde cero.**
+Árbol B+, páginas, WAL, SQL y un modo que explica en español cada consulta.
 
-`Apps Script` `Automatización`
+`Python` `B+ Tree` `WAL` `Sin dependencias`
 
-<img src="https://img.shields.io/badge/REPOSITORIO_INSTITUCIONAL_PRIVADO-64748B?style=for-the-badge&logo=lock&logoColor=white" alt="Repositorio institucional privado"/>
+<a href="https://github.com/REKOL08/minidb"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🖥️ RemoteDesk
-**Tu PC desde el navegador del celular.**
-Mouse, teclado y pantalla en vivo por WebSocket.
+### 🔄 CSV2SQL
+**De CSV y Excel a `CREATE TABLE` + `INSERT`.**
+Infiere tipos, PK y FK entre archivos para PostgreSQL, MySQL y SQLite.
 
-`Python` `WebSocket`
+`Python` `ETL` `Inferencia de esquema`
 
-<a href="https://github.com/REKOL08/remotedesk"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/REKOL08/csv2sql"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 Aula universitaria Colombia
-**Herramientas abiertas, sin instalación.**
-Consultas, ejercicios paso a paso y estadística.
+### ☕ SchemaGuard-J
+**Valida el esquema de tu BD en las pruebas.**
+Aserciones fluidas vía JDBC, reglas (FK sin índice, tablas sin PK) y snapshots.
 
-`HTML` `JavaScript`
+`Java 17` `JDBC` `JUnit 5`
 
-<a href="https://github.com/REKOL08/aula-universitaria-colombia"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/REKOL08/schemaguard-j"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧪 Matching RRHH
-**Compatibilidad candidato–vacante.**
-Índice por competencias, experiencia y formación.
+### 🇨🇴 DatosCO
+**Datos de prueba con formato colombiano.**
+Cédula, NIT con DV válido, DIVIPOLA y teléfonos. Lee tu `CREATE TABLE` y respeta las FK.
 
-`HTML` `JavaScript`
+`Python` `CLI` `Seed data`
 
-<a href="https://github.com/REKOL08/laboratorio-matching-rrhh"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/REKOL08/datosco"><img src="https://img.shields.io/badge/VER_PROYECTO-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
 </table>
+<!-- /proyectos-datos-destacados -->
+
+### 📚 Biblioteca, datos y aula
+
+| Proyecto | Qué hace | Stack |
+| --- | --- | --- |
+| [AnalisisCuant](https://github.com/BIBLIOTECAS-AREANDINA/AnalisisCuant) | Estadística cuantitativa en el navegador: pruebas t, ANOVA, alfa de Cronbach, regresión | `JavaScript` `Chart.js` |
+| [BibliometriX](https://github.com/BIBLIOTECAS-AREANDINA/BibliometriX) | Análisis bibliométrico de Scopus / WoS: índices h y g, Lotka, Bradford, coautoría | `Bibliometría` `Visualización` |
+| [Estadincho](https://github.com/REKOL08/estadincho-gen-v5) | Sube un Excel o CSV y obtén un dashboard interactivo | `Python` `pandas` |
+| [RemoteDesk](https://github.com/REKOL08/remotedesk) | Controla tu PC desde el navegador del celular por WebSocket | `Python` `WebSocket` |
+| [Aula universitaria Colombia](https://github.com/REKOL08/aula-universitaria-colombia) | Herramientas universitarias abiertas, sin instalación | `HTML` `JavaScript` |
+| [Matching RRHH](https://github.com/REKOL08/laboratorio-matching-rrhh) | Índice de compatibilidad candidato–vacante | `HTML` `JavaScript` |
+| Librín · Digitk | Chatbot de biblioteca con reservas y cargue automatizado al repositorio institucional (repos institucionales privados) | `Node.js` `n8n` `Apps Script` |
 
 <img src="./assets/j4.svg" width="100%" alt="Jarvis"/>
 
