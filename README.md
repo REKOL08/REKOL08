@@ -29,6 +29,16 @@
 
 <img src="./assets/h-projects.svg" width="100%" alt="Proyectos"/>
 
+<!-- proyectos-datos-destacados -->
+### Herramientas de datos destacadas
+
+- [MiniDB](https://github.com/REKOL08/minidb) · Motor relacional desde cero que explica sus consultas.
+- [QueryScope](https://github.com/REKOL08/queryscope) · Perfilador de consultas para SQLite y PostgreSQL que detecta regresiones.
+- [SQLGuard](https://github.com/REKOL08/sqlguard) · Auditor de migraciones SQL con salida SARIF e integración continua.
+- [CSV2SQL](https://github.com/REKOL08/csv2sql) · Conversión de archivos tabulares a SQL con inferencia de tipos y claves.
+<!-- /proyectos-datos-destacados -->
+
+
 <table>
 <tr>
 <td width="50%" valign="top">
