@@ -110,6 +110,12 @@ Cédula, NIT con DV válido, DIVIPOLA y teléfonos. Lee tu `CREATE TABLE` y resp
 </table>
 <!-- /proyectos-datos-destacados -->
 
+### 🧪 IA y experimentos reproducibles
+
+| Proyecto | Qué hace | Stack |
+| --- | --- | --- |
+| [Controles de inferencia para LLM](https://github.com/REKOL08/controles-llm-sin-entrenar) · [abrir en Colab](https://colab.research.google.com/github/REKOL08/controles-llm-sin-entrenar/blob/main/controles_llm.ipynb) | Compara cuatro perfiles de inferencia de un LLM pequeño en español (menos rodeos, adulación y rechazos), sin entrenar, con informe validado en Rust | `Python` `Google Colab` `Transformers` `Rust` |
+
 ### 📚 Biblioteca, datos y aula
 
 | Proyecto | Qué hace | Stack |
