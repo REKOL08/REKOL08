@@ -138,6 +138,13 @@ Cédula, NIT con DV válido, DIVIPOLA y teléfonos. Lee tu `CREATE TABLE` y resp
 
 </div>
 
+### 🌍 Contribuciones a código abierto
+
+| Proyecto | Qué aporto | Estado |
+| --- | --- | --- |
+| [Koha](https://translate.koha-community.org/projects/koha/) · sistema de bibliotecas | Traducción al español de Koha 26.11 en Weblate: catálogo público (OPAC) y mensajes de la interfaz del personal, con corrección de traducciones dudosas erróneas | En preparación |
+| [python-docs-es](https://github.com/python/python-docs-es) · documentación de Python | Traducción de `tutorial/interpreter` | Solicitado en [#3779](https://github.com/python/python-docs-es/issues/3779) |
+
 <img src="./assets/j5.svg" width="100%" alt="Jarvis"/>
 
 <img src="./assets/h-experience.svg" width="100%" alt="Experiencia"/>
