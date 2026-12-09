@@ -10,6 +10,9 @@
 <a href="https://orcid.org/0009-0007-1830-1054"><img src="https://img.shields.io/badge/ORCID-0009--0007--1830--1054-0369A1?style=for-the-badge&logo=orcid&logoColor=white"/></a>
 <a href="https://linkedin.com/in/alejandro-labrada-jimenez-a79768253"><img src="https://img.shields.io/badge/LinkedIn-Alejandro%20Labrada-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://g.dev/rekol08dev"><img src="https://img.shields.io/badge/Google_Developers-g.dev%2Frekol08dev-4285F4?style=for-the-badge&logo=google&logoColor=white"/></a>
+<a href="https://www.skills.google/public_profiles/6b6b2920-fff7-4f5c-8163-fd67af8ec1a9"><img src="https://img.shields.io/badge/Google_Skills-Perfil_p%C3%BAblico-34A853?logo=googlecloud&logoColor=white"/></a>
+<a href="https://huggingface.co/rekol"><img src="https://img.shields.io/badge/Hugging_Face-rekol-FFD21E?logo=huggingface&logoColor=black"/></a>
+<a href="https://github.com/REKOL08/insignias-registro"><img src="https://img.shields.io/badge/Registro-insignias-EA4335?logo=github&logoColor=white"/></a>
 <a href="https://allsoft.pages.dev"><img src="https://img.shields.io/badge/ALLSoft-allsoft.pages.dev-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white"/></a>
 
 <br><br>
@@ -214,6 +217,33 @@ philosophy: [build, test, automate, document, improve]
 | Microsoft Learn | [Web accessibility fundamentals](https://learn.microsoft.com/en-us/training/modules/web-development-101-accessibility/) | Módulo |
 | Microsoft Learn | [Introduction to Git](https://learn.microsoft.com/en-us/training/modules/intro-to-git/) | Módulo |
 | Microsoft Learn | [Prepare for an AI development project](https://learn.microsoft.com/en-us/training/modules/prepare-azure-ai-development/) | Módulo; laboratorio Azure pendiente |
+
+</details>
+
+<details open>
+<summary><b>🔗 Perfiles y credenciales</b></summary>
+
+<br>
+
+<div align="center">
+
+<a href="https://www.skills.google/public_profiles/6b6b2920-fff7-4f5c-8163-fd67af8ec1a9"><img src="https://img.shields.io/badge/Google_Skills-Ver_perfil-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/></a>
+<a href="https://g.dev/rekol08dev"><img src="https://img.shields.io/badge/Google_Developer_Program-Insignias-EA4335?style=for-the-badge&logo=google&logoColor=white"/></a>
+<a href="https://github.com/REKOL08?tab=achievements"><img src="https://img.shields.io/badge/GitHub-Logros-34A853?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://huggingface.co/rekol"><img src="https://img.shields.io/badge/Hugging_Face-rekol-FBBC04?style=for-the-badge&logo=huggingface&logoColor=black"/></a>
+
+</div>
+
+| Plataforma | Qué hay (al 2026-12-09) | Perfil |
+| --- | --- | --- |
+| Google Skills | 6 cursos completados en octubre de 2026 (IA generativa, LLM, IA responsable, generación de imágenes, transformación digital y datos). Siguiente meta: insignia de habilidad en Apps Script y AppSheet | [Perfil público](https://www.skills.google/public_profiles/6b6b2920-fff7-4f5c-8163-fd67af8ec1a9) |
+| Google Developer Program | 7 insignias: eventos (I/O 2025, DevFest 2026), comunidad (GDG Pereira) y actividad en documentación | [g.dev/rekol08dev](https://g.dev/rekol08dev) |
+| GitHub Achievements | Pull Shark (x2), YOLO y Quickdraw | [Logros](https://github.com/REKOL08?tab=achievements) |
+| Hugging Face | Perfil creado, sin modelos públicos todavía | [huggingface.co/rekol](https://huggingface.co/rekol) |
+| ORCID | Identificador de investigador | [0009-0007-1830-1054](https://orcid.org/0009-0007-1830-1054) |
+| LinkedIn | Perfil profesional | [Alejandro Labrada](https://linkedin.com/in/alejandro-labrada-jimenez-a79768253) |
+
+Registro completo, con requisitos, evidencias y plan de cursos: [insignias-registro](https://github.com/REKOL08/insignias-registro).
 
 </details>
 
